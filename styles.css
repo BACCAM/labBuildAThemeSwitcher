@@ -1,0 +1,77 @@
+body {
+    margin: 1rem;
+    font-family: sans-serif;
+    transition: background 3s, color 0.3s;
+  }
+  button {
+    border: 2px solid black;
+    padding: 6px;
+    margin: 8px;
+    border-radius: 5px;
+    background-color: rgb(199, 199, 199);
+  } 
+
+  .theme-container {
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+  }
+  
+  #theme-dropdown {
+    position: absolute;
+    top: 100%;  
+    left: 8px;
+    z-index: 1;
+  }
+
+  ul {
+    margin: 0;
+    padding: 0;
+  }
+  
+  li {
+    list-style-type: none;
+    border: 2px solid black;
+    padding: 6px;
+    margin: 4px 0;
+    width: 6rem;
+    text-align: center;
+  }
+  
+  #status {
+    text-align: center;
+    min-height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+  }
+  
+  .theme-light, #theme-light {
+    background-color: rgb(255, 255, 255);
+  }
+  
+  .theme-dark, #theme-dark {
+    background-color: rgb(66, 65, 65);
+  }
+
+  #theme-dark, #theme-blue {
+    color: white;
+  }
+  
+  .theme-sunny, #theme-sunny {
+    background-color: rgb(255, 251, 0);
+  }
+  
+  .theme-blue, #theme-blue {
+    background-color: rgb(13, 64, 203);
+  }
+
+  .dark-theme-font-color {
+    color: white;
+  }
+
+  .light-theme-font-color {
+    color: black;
+  }
+  
